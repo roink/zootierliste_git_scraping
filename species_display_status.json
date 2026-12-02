@@ -485934,6 +485934,19 @@
       "positive_evidence": {},
       "unmatched": []
     },
+    "55012668": {
+      "art": 55012668,
+      "familie": 550137,
+      "fetched_at": "2026-12-02T12:28:19Z",
+      "holders": {
+        "10006429": 0
+      },
+      "klasse": 5,
+      "missing_expected_zoo_ids": [],
+      "ordnung": 550,
+      "positive_evidence": {},
+      "unmatched": []
+    },
     "55012669": {
       "art": 55012669,
       "familie": 550045,
@@ -513509,7 +513522,7 @@
     "55015937": {
       "art": 55015937,
       "familie": 60504,
-      "fetched_at": "2026-09-02T17:54:39Z",
+      "fetched_at": "2026-12-02T12:28:24Z",
       "holders": {
         "10001810": 0
       },
@@ -515498,6 +515511,45 @@
       "klasse": 3,
       "missing_expected_zoo_ids": [],
       "ordnung": 301,
+      "positive_evidence": {},
+      "unmatched": []
+    },
+    "55016167": {
+      "art": 55016167,
+      "familie": 550119,
+      "fetched_at": "2026-12-02T12:28:20Z",
+      "holders": {
+        "10006539": 0
+      },
+      "klasse": 5,
+      "missing_expected_zoo_ids": [],
+      "ordnung": 550,
+      "positive_evidence": {},
+      "unmatched": []
+    },
+    "55016169": {
+      "art": 55016169,
+      "familie": 51302,
+      "fetched_at": "2026-12-02T12:28:22Z",
+      "holders": {
+        "10006450": 0
+      },
+      "klasse": 5,
+      "missing_expected_zoo_ids": [],
+      "ordnung": 513,
+      "positive_evidence": {},
+      "unmatched": []
+    },
+    "55016170": {
+      "art": 55016170,
+      "familie": 550149,
+      "fetched_at": "2026-12-02T12:28:23Z",
+      "holders": {
+        "10006450": 0
+      },
+      "klasse": 5,
+      "missing_expected_zoo_ids": [],
+      "ordnung": 550,
       "positive_evidence": {},
       "unmatched": []
     }
