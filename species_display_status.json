@@ -15187,7 +15187,7 @@
     "1070815": {
       "art": 1070815,
       "familie": 10814,
-      "fetched_at": "2026-09-03T17:52:19Z",
+      "fetched_at": "2026-12-03T16:35:50Z",
       "holders": {
         "10006679": 0
       },
@@ -435713,7 +435713,7 @@
     "55008178": {
       "art": 55008178,
       "familie": 30318,
-      "fetched_at": "2026-09-03T17:52:20Z",
+      "fetched_at": "2026-12-03T16:35:51Z",
       "holders": {
         "10007483": 0
       },
@@ -508556,6 +508556,19 @@
       "fetched_at": "2026-11-12T22:32:06Z",
       "holders": {
         "10006364": 0
+      },
+      "klasse": 5,
+      "missing_expected_zoo_ids": [],
+      "ordnung": 550,
+      "positive_evidence": {},
+      "unmatched": []
+    },
+    "55015232": {
+      "art": 55015232,
+      "familie": 550046,
+      "fetched_at": "2026-12-03T16:35:48Z",
+      "holders": {
+        "10007075": 0
       },
       "klasse": 5,
       "missing_expected_zoo_ids": [],
