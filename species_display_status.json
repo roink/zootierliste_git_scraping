@@ -218644,7 +218644,7 @@
     "3040502": {
       "art": 3040502,
       "familie": 30320,
-      "fetched_at": "2026-09-05T16:49:50Z",
+      "fetched_at": "2026-12-04T22:00:25Z",
       "holders": {
         "10010247": 0
       },
@@ -277363,7 +277363,7 @@
     "50901332": {
       "art": 50901332,
       "familie": 22701,
-      "fetched_at": "2026-09-05T16:49:51Z",
+      "fetched_at": "2026-12-04T22:00:26Z",
       "holders": {
         "10005550": 0
       },
@@ -468924,7 +468924,7 @@
     "55011161": {
       "art": 55011161,
       "familie": 550134,
-      "fetched_at": "2026-09-05T16:49:53Z",
+      "fetched_at": "2026-12-04T22:00:27Z",
       "holders": {
         "10006447": 0
       },
@@ -513548,7 +513548,7 @@
     "55015938": {
       "art": 55015938,
       "familie": 54209,
-      "fetched_at": "2026-09-04T17:36:57Z",
+      "fetched_at": "2026-12-04T22:00:29Z",
       "holders": {
         "10000366": 1
       },
@@ -513556,7 +513556,7 @@
       "missing_expected_zoo_ids": [],
       "ordnung": 542,
       "positive_evidence": {
-        "10000366": "Quellen/Nachweise: - Besuch 06/2025 (gesehen, hinter den Kulissen)"
+        "10000366": "Quellen/Nachweise: - Besuch 06/2025 (gesehen, hinter den Kulissen) - Besuch 11/2026 (gesehen, hinter den Kulissen)"
       },
       "unmatched": []
     },
@@ -515563,6 +515563,64 @@
       "klasse": 5,
       "missing_expected_zoo_ids": [],
       "ordnung": 550,
+      "positive_evidence": {},
+      "unmatched": []
+    },
+    "55016171": {
+      "art": 55016171,
+      "familie": 550072,
+      "fetched_at": "2026-12-04T22:00:19Z",
+      "holders": {
+        "10000067": 1
+      },
+      "klasse": 5,
+      "missing_expected_zoo_ids": [],
+      "ordnung": 550,
+      "positive_evidence": {
+        "10000067": "Zucht - Haltung hinter den Kulissen Quellen/Nachweise: - MA 12/2026 ---- - Besuch 12/2026 (gesehen hinter den Kulissen)"
+      },
+      "unmatched": []
+    },
+    "55016172": {
+      "art": 55016172,
+      "familie": 30112,
+      "fetched_at": "2026-12-04T22:00:20Z",
+      "holders": {
+        "10006365": 0,
+        "10006373": 0,
+        "10009066": 0
+      },
+      "klasse": 3,
+      "missing_expected_zoo_ids": [],
+      "ordnung": 301,
+      "positive_evidence": {},
+      "unmatched": []
+    },
+    "55016173": {
+      "art": 55016173,
+      "familie": 11503,
+      "fetched_at": "2026-12-04T22:00:22Z",
+      "holders": {
+        "10008864": 1
+      },
+      "klasse": 1,
+      "missing_expected_zoo_ids": [],
+      "ordnung": 115,
+      "positive_evidence": {
+        "10008864": "Kept behind the scenes Quellen/Nachweise: - Visit 08/2026 (seen backstage)"
+      },
+      "unmatched": []
+    },
+    "55016175": {
+      "art": 55016175,
+      "familie": 11342,
+      "fetched_at": "2026-12-04T22:00:23Z",
+      "holders": {
+        "10000313": 0
+      },
+      "klasse": 1,
+      "missing_expected_zoo_ids": [],
+      "ordnung": 113,
       "positive_evidence": {},
       "unmatched": []
     }
