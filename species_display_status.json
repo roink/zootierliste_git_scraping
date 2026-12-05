@@ -460662,7 +460662,7 @@
     "55010500": {
       "art": 55010500,
       "familie": 20801,
-      "fetched_at": "2026-09-06T17:04:41Z",
+      "fetched_at": "2026-12-05T21:54:19Z",
       "holders": {
         "10008213": 0
       },
@@ -495776,7 +495776,7 @@
     "55013824": {
       "art": 55013824,
       "familie": 10602,
-      "fetched_at": "2026-09-06T17:04:43Z",
+      "fetched_at": "2026-12-05T21:54:20Z",
       "holders": {
         "10008213": 0
       },
@@ -515621,6 +515621,19 @@
       "klasse": 1,
       "missing_expected_zoo_ids": [],
       "ordnung": 113,
+      "positive_evidence": {},
+      "unmatched": []
+    },
+    "55016177": {
+      "art": 55016177,
+      "familie": 30324,
+      "fetched_at": "2026-12-05T21:54:17Z",
+      "holders": {
+        "10006100": 0
+      },
+      "klasse": 3,
+      "missing_expected_zoo_ids": [],
+      "ordnung": 303,
       "positive_evidence": {},
       "unmatched": []
     }
