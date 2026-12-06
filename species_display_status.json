@@ -515636,6 +515636,32 @@
       "ordnung": 303,
       "positive_evidence": {},
       "unmatched": []
+    },
+    "55016178": {
+      "art": 55016178,
+      "familie": 550021,
+      "fetched_at": "2026-12-06T21:53:26Z",
+      "holders": {
+        "10006357": 0
+      },
+      "klasse": 5,
+      "missing_expected_zoo_ids": [],
+      "ordnung": 550,
+      "positive_evidence": {},
+      "unmatched": []
+    },
+    "55016179": {
+      "art": 55016179,
+      "familie": 10213,
+      "fetched_at": "2026-12-06T21:53:27Z",
+      "holders": {
+        "10006100": 0
+      },
+      "klasse": 1,
+      "missing_expected_zoo_ids": [],
+      "ordnung": 102,
+      "positive_evidence": {},
+      "unmatched": []
     }
   }
 }
