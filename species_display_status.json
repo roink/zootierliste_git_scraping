@@ -515688,6 +515688,35 @@
       "ordnung": 550,
       "positive_evidence": {},
       "unmatched": []
+    },
+    "55016181": {
+      "art": 55016181,
+      "familie": 54305,
+      "fetched_at": "2026-12-09T00:42:38Z",
+      "holders": {
+        "10006353": 1
+      },
+      "klasse": 5,
+      "missing_expected_zoo_ids": [],
+      "ordnung": 543,
+      "positive_evidence": {
+        "10006353": "Hinter den Kulissen / Behind the scenes at PCBA Quellen/Nachweise: - 11/2025: https://sites.google.com/view/speciesgallery/fish/ray-finned-fish/beloniform/ricefish-and-medaka-adrianichthyid/moramo-ricefish?authuser=0"
+      },
+      "unmatched": []
+    },
+    "55016185": {
+      "art": 55016185,
+      "familie": 11507,
+      "fetched_at": "2026-12-09T00:42:39Z",
+      "holders": {
+        "10006323": 0,
+        "10006333": 0
+      },
+      "klasse": 1,
+      "missing_expected_zoo_ids": [],
+      "ordnung": 115,
+      "positive_evidence": {},
+      "unmatched": []
     }
   }
 }
