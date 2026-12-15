@@ -414233,16 +414233,14 @@
     "55005792": {
       "art": 55005792,
       "familie": 40206,
-      "fetched_at": "2026-08-11T16:18:16Z",
+      "fetched_at": "2026-12-15T11:28:07Z",
       "holders": {
-        "10000453": 1
+        "10003510": 0
       },
       "klasse": 4,
       "missing_expected_zoo_ids": [],
       "ordnung": 402,
-      "positive_evidence": {
-        "10000453": "Hinter den Kulissen Bestand 03/2021: 0,2,0 Quellen/Nachweise: - [MAT2015bTG] Matschei, Ch. (2015) Tiergarten, Heft 4/2015, S. 4 - 24 (Besuch 2015, gesehen) ---- - Besuch 04/2015 (gesehen) -Besuch 05/2016 (gesehen, ausgeschildert) - Besuch 05/2019 (nicht gesehen, nicht ausgeschildert) - pers. MItt. (E-Mail an ZTL v. 08.03.2021) - Besuch 08/2021 (nicht gesehen, nicht ausgeschildert) - Besuch 06/2025 (nicht gesehen, nicht ausgeschildert) - Besuch 02/2026 (nicht gesehen, nicht ausgeschildert)"
-      },
+      "positive_evidence": {},
       "unmatched": []
     },
     "55005794": {
@@ -515809,6 +515807,19 @@
       "klasse": 2,
       "missing_expected_zoo_ids": [],
       "ordnung": 250,
+      "positive_evidence": {},
+      "unmatched": []
+    },
+    "55016201": {
+      "art": 55016201,
+      "familie": 52601,
+      "fetched_at": "2026-12-15T11:28:05Z",
+      "holders": {},
+      "klasse": 5,
+      "missing_expected_zoo_ids": [
+        10003510
+      ],
+      "ordnung": 526,
       "positive_evidence": {},
       "unmatched": []
     }
