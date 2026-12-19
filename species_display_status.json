@@ -513858,7 +513858,7 @@
     "55015970": {
       "art": 55015970,
       "familie": 550072,
-      "fetched_at": "2026-09-20T17:29:05Z",
+      "fetched_at": "2026-12-19T18:27:11Z",
       "holders": {
         "10000403": 1
       },
@@ -513866,14 +513866,14 @@
       "missing_expected_zoo_ids": [],
       "ordnung": 550,
       "positive_evidence": {
-        "10000403": "seit 2026 hinter den Kulissen Quellen/Nachweise: - Besuch 09/2026 (gesehen)"
+        "10000403": "seit 2026 - Haltung hinter den Kulissen Quellen/Nachweise: - Besuch 09/2026 (gesehen hinter den Kulissen)"
       },
       "unmatched": []
     },
     "55015972": {
       "art": 55015972,
       "familie": 60702,
-      "fetched_at": "2026-09-20T17:29:07Z",
+      "fetched_at": "2026-12-19T18:27:12Z",
       "holders": {
         "10009508": 0
       },
@@ -515890,6 +515890,19 @@
         10006609
       ],
       "ordnung": 523,
+      "positive_evidence": {},
+      "unmatched": []
+    },
+    "55016209": {
+      "art": 55016209,
+      "familie": 53602,
+      "fetched_at": "2026-12-19T18:27:09Z",
+      "holders": {
+        "10000982": 0
+      },
+      "klasse": 5,
+      "missing_expected_zoo_ids": [],
+      "ordnung": 536,
       "positive_evidence": {},
       "unmatched": []
     }
