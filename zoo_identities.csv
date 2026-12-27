@@ -1577,7 +1577,7 @@ zoo_id,zoo_name,country
 10001914,Guernsey (Zoo / Bird Gardens - geschlossen 1990),Vereinigtes Königreich/Bailiwick of Guernsey
 10001915,Great Witchingham (The Animal Ark - vormals Norfolk Wildlife Park - geschlossen 2011),Vereinigtes Königreich
 10001916,Olney (Flamingo Zoological Park - geschlossen 2001),Vereinigtes Königreich
-10001917,Ilfracombe (Combe Martin Wildlife),Vereinigtes Königreich
+10001917,Ilfracombe (Combe Martin Wildlife - geschlossen 2026),Vereinigtes Königreich
 10001918,Eynsford (Eagle Heights Wildlife Foundation),Vereinigtes Königreich
 10001919,Warwick (Hawk Experience - vormals Warwick Castle Falconary),Vereinigtes Königreich
 10001920,Stagsden (Bird Gardens - geschlossen 1994),Vereinigtes Königreich
@@ -2763,7 +2763,7 @@ zoo_id,zoo_name,country
 10003236,Mbrostar (Safari Park ZOO Fier - geschlossen 2018),Albanien
 10003237,Germenj (Kopesht zoologjik Vila Germenj Jorgo - geschlossen),Albanien
 10003238,Grabovica (Mini-Zoo von Eco-selo Grabovica),Bosnien-Herzegowina
-10003239,Liminka (Kukka-ja eläinpuisto Escurial),Finnland
+10003239,Liminka (Kukka-ja eläinpuisto Escurial - geschlossen 2023),Finnland
 10003240,Kotka (Maretarium),Finnland
 10003241,Feanwâlden (Sanjes Safari – vormals Dierenpark Sanjeszoo),Niederlande
 10003242,Delfzijl (MuzeeAquarium),Niederlande
@@ -3277,7 +3277,7 @@ zoo_id,zoo_name,country
 10003785,Kelvä (Elämyspiha PikkuKili),Finnland
 10003786,Keskiranta (Kuusamon Suurpetokeskus),Finnland
 10003787,Orimattila (Orimattilan kotieläinpuisto),Finnland
-10003788,Maksniemi (Kotieläinpuisto Arkadia),Finnland
+10003788,Maksniemi (Kotieläinpuisto Arkadia - geschlossen 2025),Finnland
 10003789,Äkäslompolo (Konijänkän kotieläinpiha - geschlossen 2019),Finnland
 10003790,Vehmasmäki (Kuopion Eläinpuisto),Finnland
 10003791,Kuopio (Rauhalahden Eläinpuisto),Finnland
@@ -3881,7 +3881,7 @@ zoo_id,zoo_name,country
 10004422,Martove (Rozplidnyk dykykh i ekzotychnykh ptakhiv Pechenizke pole),Ukraine
 10004423,Melitopol (Strauspark - YUH),Ukraine
 10004424,Mramorne (Park ptakhiv Zarichne),Ukraine/Krim
-10004425,Nova Kakhovka (Zoopark Kazkova dibrova),Ukraine
+10004425,Nova Kakhovka (Zoopark Kazkova dibrova - geschlossen 2023),Ukraine
 10004426,Novi Petrivtsi (Zoopark Mezhyhiry),Ukraine
 10004427,Novooleksandrivka (Safari-park Yelanetskyy step),Ukraine
 10004428,Novoozerne (Baza vidpochynku Stepova gavan),Ukraine/Krim
@@ -9233,7 +9233,7 @@ zoo_id,zoo_name,country
 10010085,Bujumbura (Le Zoo du Musée Vivant),Burundi
 10010086,Djeregbe (Zoo Bimyns),Benin
 10010087,Somerset village (Dolphin Quest Bermuda),Vereinigtes Königreich/Bermuda
-10010088,Jerudong (Kay Tak Elephant exhibit),Brunei Darussalam
+10010088,Jerudong (Kay Tak Elephant exhibit - geschlossen 2022),Brunei Darussalam
 10010089,Sungai Kelugos (Louis Mini Zoo - geschlossen),Brunei Darussalam
 10010091,Abiko (Paraiso),Japan
 10010092,Jakarta (Habitat Park),Indonesien
